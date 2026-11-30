@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T06:49+00:00",
+  "generated_at": "2026-11-30T07:21+00:00",
   "total": 75,
   "thresholds": {
     "stale_months": 18,
@@ -14,7 +14,7 @@
       "description": "Autograd and XLA-powered numerical computing. Almost everything below depends on it.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 36674,
+      "stars": 36697,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -27,7 +27,7 @@
       "description": "The open-source compiler that turns JAX programs into accelerator code.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 4682,
+      "stars": 4695,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -40,8 +40,8 @@
       "description": "Runs PyTorch model code directly on JAX. Useful when migrating PyTorch codebases incrementally.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 253,
-      "last_push_months_ago": 1.0,
+      "stars": 252,
+      "last_push_months_ago": 1.2,
       "archived": false,
       "flag": ""
     },
@@ -53,8 +53,8 @@
       "description": "The neural network library Google and DeepMind use internally. NNX adds object-oriented state management on top of JAX's functional core.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 7370,
-      "last_push_months_ago": 0.2,
+      "stars": 7371,
+      "last_push_months_ago": 0.4,
       "archived": false,
       "flag": ""
     },
@@ -66,8 +66,8 @@
       "description": "Everything is a PyTree. Minimal abstractions; common in scientific ML and among PyTorch users moving to JAX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 3001,
-      "last_push_months_ago": 0.9,
+      "stars": 3005,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -80,7 +80,7 @@
       "status": "🔴",
       "suggested": "🔴",
       "stars": 1897,
-      "last_push_months_ago": 17.0,
+      "last_push_months_ago": 17.3,
       "archived": true,
       "flag": ""
     },
@@ -92,7 +92,7 @@
       "description": "The undisputed king of gradient processing — composable optimizer transforms used in every serious JAX training loop.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2368,
+      "stars": 2373,
       "last_push_months_ago": 0.1,
       "archived": false,
       "flag": ""
@@ -105,8 +105,8 @@
       "description": "The 2026 standard for multi-host checkpointing, model exporting, and resumable training at scale.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 541,
-      "last_push_months_ago": 0.1,
+      "stars": 542,
+      "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
     },
@@ -118,7 +118,7 @@
       "description": "Deterministic, JAX-native high-throughput data loading — the TPU-era replacement for `tf.data`.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 810,
+      "stars": 812,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -132,7 +132,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 957,
-      "last_push_months_ago": 1.5,
+      "last_push_months_ago": 1.7,
       "archived": false,
       "flag": ""
     },
@@ -144,8 +144,8 @@
       "description": "Shape-and-dtype-aware type hints that catch bugs *before* the first JIT compile.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 1882,
-      "last_push_months_ago": 0.9,
+      "stars": 1884,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -158,7 +158,7 @@
       "status": "🟡",
       "suggested": "🟡",
       "stars": 47,
-      "last_push_months_ago": 29.7,
+      "last_push_months_ago": 30.0,
       "archived": false,
       "flag": ""
     },
@@ -171,7 +171,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 131,
-      "last_push_months_ago": 0.8,
+      "last_push_months_ago": 1.0,
       "archived": false,
       "flag": ""
     },
@@ -183,7 +183,7 @@
       "description": "NVIDIA's nightly CI and optimized container images for running JAX workloads on H100/B200 GPUs.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 439,
+      "stars": 441,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -197,7 +197,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 552,
-      "last_push_months_ago": 0.9,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -209,7 +209,7 @@
       "description": "Google's pure-JAX LLM training reference. Scales from a single TPU to multi-pod runs.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2472,
+      "stars": 2488,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -222,8 +222,8 @@
       "description": "Google's post-training toolkit on JAX: SFT, RLHF (PPO/GRPO/DAPO), and tool-using agentic RL, built on Flax NNX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2520,
-      "last_push_months_ago": 0.0,
+      "stars": 2527,
+      "last_push_months_ago": 0.1,
       "archived": false,
       "flag": ""
     },
@@ -235,8 +235,8 @@
       "description": "Stanford CRFM's scalable foundation-model trainer with named tensors and bit-level determinism.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 720,
-      "last_push_months_ago": 9.9,
+      "stars": 722,
+      "last_push_months_ago": 10.1,
       "archived": false,
       "flag": ""
     },
@@ -248,7 +248,7 @@
       "description": "Training and serving for Llama/Mixtral/Falcon/Qwen families in JAX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 378,
+      "stars": 379,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -262,7 +262,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 177,
-      "last_push_months_ago": 12.4,
+      "last_push_months_ago": 12.6,
       "archived": false,
       "flag": ""
     },
@@ -275,7 +275,7 @@
       "status": "🟡",
       "suggested": "🟡",
       "stars": 143,
-      "last_push_months_ago": 32.9,
+      "last_push_months_ago": 33.1,
       "archived": false,
       "flag": ""
     },
@@ -288,7 +288,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 41,
-      "last_push_months_ago": 0.8,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -300,8 +300,8 @@
       "description": "Pre-train, fine-tune, evaluate and serve LLMs in JAX/Flax — the original reference used in several early open models; stable but slower-moving.",
       "status": "🟡",
       "suggested": "🟡",
-      "stars": 2515,
-      "last_push_months_ago": 27.3,
+      "stars": 2513,
+      "last_push_months_ago": 27.6,
       "archived": false,
       "flag": ""
     },
@@ -313,7 +313,7 @@
       "description": "DeepMind's state-of-the-art predictor for protein, nucleic-acid and ligand structure. *Weights gated; non-commercial research license.*",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 8802,
+      "stars": 8818,
       "last_push_months_ago": 0.1,
       "archived": false,
       "flag": ""
@@ -327,7 +327,7 @@
       "status": "🟡",
       "suggested": "🟢",
       "stars": 108,
-      "last_push_months_ago": 2.6,
+      "last_push_months_ago": 2.8,
       "archived": false,
       "flag": ""
     },
@@ -339,8 +339,8 @@
       "description": "Numerical ODE / SDE / CDE solvers in JAX — the canonical answer for Neural ODEs and continuous-time models.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2131,
-      "last_push_months_ago": 2.5,
+      "stars": 2134,
+      "last_push_months_ago": 2.8,
       "archived": false,
       "flag": ""
     },
@@ -353,7 +353,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 632,
-      "last_push_months_ago": 3.4,
+      "last_push_months_ago": 3.6,
       "archived": false,
       "flag": ""
     },
@@ -366,7 +366,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 1072,
-      "last_push_months_ago": 0.8,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -378,8 +378,8 @@
       "description": "Massively parallel differentiable rigid-body physics — training humanoid policies on a single GPU in minutes.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 3266,
-      "last_push_months_ago": 1.1,
+      "stars": 3271,
+      "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
     },
@@ -391,8 +391,8 @@
       "description": "Differentiable molecular dynamics at accelerator speed — end-to-end backprop through an MD trajectory.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 1475,
-      "last_push_months_ago": 0.9,
+      "stars": 1477,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -405,7 +405,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 334,
-      "last_push_months_ago": 0.7,
+      "last_push_months_ago": 0.9,
       "archived": false,
       "flag": ""
     },
@@ -417,8 +417,8 @@
       "description": "Autodesk's differentiable, massively parallel Lattice-Boltzmann fluid solver for ML-in-the-loop CFD.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 521,
-      "last_push_months_ago": 0.1,
+      "stars": 524,
+      "last_push_months_ago": 0.3,
       "archived": false,
       "flag": ""
     },
@@ -430,8 +430,8 @@
       "description": "Finite-Difference Time-Domain electromagnetic simulation in JAX — design photonic devices with autograd.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 379,
-      "last_push_months_ago": 0.1,
+      "stars": 383,
+      "last_push_months_ago": 0.3,
       "archived": false,
       "flag": ""
     },
@@ -444,7 +444,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 136,
-      "last_push_months_ago": 6.5,
+      "last_push_months_ago": 6.8,
       "archived": false,
       "flag": ""
     },
@@ -456,8 +456,8 @@
       "description": "Self-consistent particle-in-cell plasma simulations — classical HPC physics meets JAX autodiff.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 35,
-      "last_push_months_ago": 0.1,
+      "stars": 36,
+      "last_push_months_ago": 0.3,
       "archived": false,
       "flag": ""
     },
@@ -470,7 +470,7 @@
       "status": "🟡",
       "suggested": "🟡",
       "stars": 5,
-      "last_push_months_ago": 22.4,
+      "last_push_months_ago": 22.6,
       "archived": false,
       "flag": ""
     },
@@ -483,7 +483,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 249,
-      "last_push_months_ago": 16.9,
+      "last_push_months_ago": 17.1,
       "archived": false,
       "flag": ""
     },
@@ -496,7 +496,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 75,
-      "last_push_months_ago": 0.2,
+      "last_push_months_ago": 0.5,
       "archived": false,
       "flag": ""
     },
@@ -522,7 +522,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 221,
-      "last_push_months_ago": 8.0,
+      "last_push_months_ago": 8.3,
       "archived": false,
       "flag": ""
     },
@@ -534,8 +534,8 @@
       "description": "Los Alamos' scientific computational imaging — plug-and-play priors and inverse problems in JAX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 175,
-      "last_push_months_ago": 0.0,
+      "stars": 176,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -548,7 +548,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 24,
-      "last_push_months_ago": 2.1,
+      "last_push_months_ago": 2.3,
       "archived": false,
       "flag": ""
     },
@@ -560,8 +560,8 @@
       "description": "Differentiable ray tracing for radio propagation — wireless-channel modelling with gradients.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 67,
-      "last_push_months_ago": 0.1,
+      "stars": 68,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -574,7 +574,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 40,
-      "last_push_months_ago": 1.2,
+      "last_push_months_ago": 1.4,
       "archived": false,
       "flag": ""
     },
@@ -587,7 +587,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 48,
-      "last_push_months_ago": 1.5,
+      "last_push_months_ago": 1.8,
       "archived": false,
       "flag": ""
     },
@@ -599,8 +599,8 @@
       "description": "The mainstream full-DSL probabilistic programming language — Pyro semantics on a JAX engine.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2784,
-      "last_push_months_ago": 0.2,
+      "stars": 2787,
+      "last_push_months_ago": 0.4,
       "archived": false,
       "flag": ""
     },
@@ -612,8 +612,8 @@
       "description": "Composable samplers — NUTS, HMC, SMC, VI — with no DSL lock-in. Bring your own log-density.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 1140,
-      "last_push_months_ago": 0.0,
+      "stars": 1146,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -626,7 +626,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 659,
-      "last_push_months_ago": 0.2,
+      "last_push_months_ago": 0.4,
       "archived": false,
       "flag": ""
     },
@@ -639,7 +639,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 1025,
-      "last_push_months_ago": 0.7,
+      "last_push_months_ago": 0.9,
       "archived": false,
       "flag": ""
     },
@@ -651,7 +651,7 @@
       "description": "Gaussian Processes in JAX — a didactic, extensible framework for kernel machines.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 676,
+      "stars": 675,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -665,7 +665,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 350,
-      "last_push_months_ago": 0.4,
+      "last_push_months_ago": 0.6,
       "archived": false,
       "flag": ""
     },
@@ -678,7 +678,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 246,
-      "last_push_months_ago": 0.5,
+      "last_push_months_ago": 0.7,
       "archived": false,
       "flag": ""
     },
@@ -691,7 +691,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 110,
-      "last_push_months_ago": 3.5,
+      "last_push_months_ago": 3.7,
       "archived": false,
       "flag": ""
     },
@@ -703,8 +703,8 @@
       "description": "Fully vectorized, end-to-end JIT'd RL pipelines — PPO on 2048 envs without leaving JAX. Low recent commit activity, but remains the canonical reference for the JAX-native RL-loop pattern.",
       "status": "🟡",
       "suggested": "🟡",
-      "stars": 1127,
-      "last_push_months_ago": 26.4,
+      "stars": 1130,
+      "last_push_months_ago": 26.6,
       "archived": false,
       "flag": ""
     },
@@ -717,7 +717,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 877,
-      "last_push_months_ago": 1.2,
+      "last_push_months_ago": 1.4,
       "archived": false,
       "flag": ""
     },
@@ -729,7 +729,7 @@
       "description": "Classic Gym environments re-implemented in JAX — CartPole, Atari-lite, bsuite, and more, all JIT-compatible.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 944,
+      "stars": 945,
       "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
@@ -742,8 +742,8 @@
       "description": "Vectorized board-game environments with an AlphaZero reference — Chess, Shogi, Go at scale.",
       "status": "🟡",
       "suggested": "🟡",
-      "stars": 660,
-      "last_push_months_ago": 20.6,
+      "stars": 661,
+      "last_push_months_ago": 20.8,
       "archived": false,
       "flag": ""
     },
@@ -756,7 +756,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 184,
-      "last_push_months_ago": 2.4,
+      "last_push_months_ago": 2.6,
       "archived": false,
       "flag": ""
     },
@@ -768,8 +768,8 @@
       "description": "Quality-Diversity optimization — MAP-Elites and neuro-evolution at accelerator speed.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 366,
-      "last_push_months_ago": 12.7,
+      "stars": 367,
+      "last_push_months_ago": 13.0,
       "archived": false,
       "flag": ""
     },
@@ -781,8 +781,8 @@
       "description": "JAX-based evolutionary strategies — CMA-ES, OpenAI-ES, NSLC, ready to vectorize.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 806,
-      "last_push_months_ago": 0.0,
+      "stars": 808,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -795,7 +795,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 1452,
-      "last_push_months_ago": 0.4,
+      "last_push_months_ago": 0.6,
       "archived": false,
       "flag": ""
     },
@@ -807,8 +807,8 @@
       "description": "DeepMind's Monte-Carlo Tree Search primitives in native JAX — MuZero-style planning, vectorized.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 2686,
-      "last_push_months_ago": 1.6,
+      "stars": 2689,
+      "last_push_months_ago": 1.8,
       "archived": false,
       "flag": ""
     },
@@ -821,7 +821,7 @@
       "status": "🟡",
       "suggested": "🟡",
       "stars": 166,
-      "last_push_months_ago": 25.2,
+      "last_push_months_ago": 25.4,
       "archived": false,
       "flag": ""
     },
@@ -833,8 +833,8 @@
       "description": "Google Research's JAX/Flax library for vision transformers, video, and multi-modal research — the *living* vision codebase in JAX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 3848,
-      "last_push_months_ago": 0.7,
+      "stars": 3850,
+      "last_push_months_ago": 1.0,
       "archived": false,
       "flag": ""
     },
@@ -847,7 +847,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 453,
-      "last_push_months_ago": 0.6,
+      "last_push_months_ago": 0.8,
       "archived": false,
       "flag": ""
     },
@@ -859,8 +859,8 @@
       "description": "Computational neuroscience and brain-inspired computing — differentiable spiking networks and neural dynamics.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 720,
-      "last_push_months_ago": 0.9,
+      "stars": 721,
+      "last_push_months_ago": 1.1,
       "archived": false,
       "flag": ""
     },
@@ -873,7 +873,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 17,
-      "last_push_months_ago": 0.1,
+      "last_push_months_ago": 0.2,
       "archived": false,
       "flag": ""
     },
@@ -912,7 +912,7 @@
       "status": "🟢",
       "suggested": "🟢",
       "stars": 140,
-      "last_push_months_ago": 4.5,
+      "last_push_months_ago": 4.8,
       "archived": false,
       "flag": ""
     },
@@ -924,8 +924,8 @@
       "description": "Optimal transport — Sinkhorn, low-rank Gromov-Wasserstein, and neural OT — the reference toolkit in JAX.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 773,
-      "last_push_months_ago": 0.1,
+      "stars": 777,
+      "last_push_months_ago": 0.3,
       "archived": false,
       "flag": ""
     },
@@ -937,8 +937,8 @@
       "description": "GCHQ's coreset algorithms for compressing large datasets while preserving statistical structure.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 43,
-      "last_push_months_ago": 0.3,
+      "stars": 44,
+      "last_push_months_ago": 0.1,
       "archived": false,
       "flag": ""
     },
@@ -950,8 +950,8 @@
       "description": "A compiler + runtime for running JAX programs under Secure Multi-Party Computation — privacy-preserving ML, the compiler way.",
       "status": "🟢",
       "suggested": "🟢",
-      "stars": 330,
-      "last_push_months_ago": 0.1,
+      "stars": 332,
+      "last_push_months_ago": 0.0,
       "archived": false,
       "flag": ""
     },
@@ -964,7 +964,7 @@
       "status": "🔴",
       "suggested": "🔴",
       "stars": 952,
-      "last_push_months_ago": 28.8,
+      "last_push_months_ago": 29.1,
       "archived": true,
       "flag": ""
     },
@@ -977,7 +977,7 @@
       "status": "🔴",
       "suggested": "🔴",
       "stars": 1475,
-      "last_push_months_ago": 32.2,
+      "last_push_months_ago": 32.4,
       "archived": true,
       "flag": ""
     }
